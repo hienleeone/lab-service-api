@@ -1,0 +1,15 @@
+{
+  "name": "lab-service-api-gateway",
+  "version": "2.1.2",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.4",
+    "mongodb": "^7.9.1"
+  }
+}
